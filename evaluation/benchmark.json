@@ -1,0 +1,43 @@
+
+[
+    {
+        "query": "nasi goreng",
+        "relevant_docs": [0, 202, 222]
+    },
+    {
+        "query": "mie ayam",
+        "relevant_docs": [1]
+    },
+    {
+        "query": "seblak",
+        "relevant_docs": [2]
+    },
+    {
+        "query": "soto",
+        "relevant_docs": [4, 97, 254, 256]
+    },
+    {
+        "query": "rendang",
+        "relevant_docs": [14, 253]
+    },
+    {
+        "query": "ayam goreng",
+        "relevant_docs": [5, 250]
+    },
+    {
+        "query": "sambal",
+        "relevant_docs": [67, 251]
+    },
+    {
+        "query": "ikan bakar",
+        "relevant_docs": [205]
+    },
+    {
+        "query": "sayur asem",
+        "relevant_docs": [13, 240]
+    },
+    {
+        "query": "nasi liwet",
+        "relevant_docs": [12, 224]
+    }
+]

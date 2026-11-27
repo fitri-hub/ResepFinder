@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+lxml
+pandas
+numpy
+scikit-learn
+rank-bm25
+Sastrawi
+nltk
+streamlit
+plotly
+tqdm
+datasets
