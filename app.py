@@ -234,6 +234,54 @@ header, footer {
         width: 205px;
     }
 }
+
+
+/* =====================================
+   TOMBOL HERO BERANDA
+===================================== */
+
+.st-key-hero_section {
+    position: relative;
+}
+
+.st-key-hero_section .st-key-btn_cari_resep,
+.st-key-hero_section .st-key-btn_perbandingan {
+    position: absolute;
+    top: 600px;
+    z-index: 20;
+    width: 220px;
+}
+
+.st-key-hero_section .st-key-btn_cari_resep {
+    left: calc(50% - 230px);
+}
+
+.st-key-hero_section .st-key-btn_perbandingan {
+    left: calc(50% + 10px);
+}
+
+.st-key-hero_section .st-key-btn_cari_resep button,
+.st-key-hero_section .st-key-btn_perbandingan button {
+    width: 100%;
+    min-height: 48px;
+    border-radius: 30px;
+    background: #F9F5EA;
+    color: #545148;
+    border: 1px solid rgba(249, 245, 234, 0.8);
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+}
+
+.st-key-hero_section .st-key-btn_cari_resep button:hover,
+.st-key-hero_section .st-key-btn_perbandingan button:hover {
+    background: #E2D0C4;
+    color: #545148;
+    border-color: #E2D0C4;
+    transform: translateY(-3px);
+}
+
 </style>
 """, unsafe_allow_html=True)
 
@@ -369,39 +417,34 @@ if hero_image.exists():
     </section>
     """
 
-    components.html(hero_html, height=750, scrolling=False)
 
-    # Tombol menuju halaman pencarian resep
-_, button_col, _ = st.columns([1, 2, 1])
+    with st.container(key="hero_section"):
 
-with button_col:
-    if st.button(
-        "Mulai Cari Resep",
-        use_container_width=True,
-        key="btn_cari_resep"
-    ):
-        st.switch_page("pages/1_Cari_Resep.py")
+        components.html(
+            hero_html,
+            height=750,
+            scrolling=False
+        )
 
-# =====================================
-# TOMBOL PERBANDINGAN ALGORITMA
-# =====================================
+        # Tombol menuju halaman pencarian resep
+        if st.button(
+            "Mulai Cari Resep",
+            key="btn_cari_resep"
+        ):
+            st.switch_page("pages/1_Cari_Resep.py")
 
-st.markdown(
-    "<div style='text-align:center; margin-top:10px;'>",
-    unsafe_allow_html=True
-)
+        # Tombol menuju halaman perbandingan algoritma
+        if st.button(
+            "Lihat Perbandingan Algoritma",
+            key="btn_perbandingan"
+        ):
+            st.switch_page("pages/2_Perbandingan.py")
 
-if st.button(
-    "Lihat Perbandingan Algoritma",
-    key="btn_perbandingan"
-):
-    st.switch_page("pages/2_Perbandingan.py")
-
-st.markdown("</div>", unsafe_allow_html=True)
 
 # =====================================
 # FOOD CAROUSEL
 # =====================================
+
 
 st.markdown("""
 <div class="section-heading">Jelajahi Cita Rasa Nusantara</div>

@@ -17,7 +17,6 @@ from bm25_search import BM25Search
 
 st.set_page_config(
     page_title="Cari Resep | ResepFinder",
-    page_icon="🔎",
     layout="wide"
 )
 
@@ -114,7 +113,7 @@ except Exception as error:
 st.page_link("app.py", label="← Kembali ke Beranda")
 
 st.markdown("""
-<div class="title">Temukan Resep Favoritmu 🍲</div>
+<div class="title">Temukan Resep Favoritmu </div>
 <div class="subtitle">
 Cari berbagai inspirasi masakan dari koleksi 300 resep ResepFinder.
 </div>
@@ -147,7 +146,7 @@ with st.form("search_recipe"):
         )
 
     submitted = st.form_submit_button(
-        "🔎 Cari Resep",
+        "Cari Resep",
         use_container_width=True
     )
 
